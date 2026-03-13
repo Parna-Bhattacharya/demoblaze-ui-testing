@@ -90,7 +90,7 @@ def test_laptop(login, added_products):
 
     product_page = ProductPage(login)
 
-    product_name = product_page.select_laptop_by_name("MacBook air")
+    product_name = product_page.select_random_laptop()
 
     logger.info(f"Laptop added to cart: {product_name}")
 
@@ -171,3 +171,7 @@ def test_place_order_and_verify(login):
     checkout.close_confirmation()
 
     logger.info("Checkout test completed successfully")
+
+
+
+

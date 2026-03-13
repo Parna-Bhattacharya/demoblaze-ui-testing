@@ -80,3 +80,475 @@
 2026-03-12 15:58:14,585 - INFO - Confirmation details: Id: 6719408Amount: 2280 USDCard Number: 4999999999999999Name: parnaDate: 12/2/2026
 2026-03-12 15:58:14,585 - INFO - Closing confirmation modal
 2026-03-12 15:58:15,015 - INFO - Checkout test completed successfully
+2026-03-12 17:42:27,951 - INFO - Starting signup and login process
+2026-03-12 17:42:29,955 - INFO - Signup dialog message: Sign up successful.
+2026-03-12 17:42:47,435 - INFO - Login successful. Message: Welcome user_a00e5f5b
+2026-03-12 17:42:47,441 - INFO - Selecting phone product
+2026-03-12 17:42:47,442 - INFO - Navigating to Phones category
+2026-03-12 17:42:49,557 - INFO - Selected phone: Iphone 6 32gb
+2026-03-12 17:42:50,101 - INFO - Adding phone to cart
+2026-03-12 17:42:52,560 - INFO - Phone add-to-cart dialog: Product added.
+2026-03-12 17:42:52,567 - INFO - Phone added to cart: Iphone 6 32gb
+2026-03-12 17:42:52,569 - INFO - Selecting laptop product
+2026-03-12 17:42:52,569 - INFO - Navigating to Laptops category
+2026-03-12 17:42:53,534 - INFO - Selecting laptop: MacBook air
+2026-03-12 17:42:56,181 - INFO - Adding laptop to cart
+2026-03-12 17:42:57,607 - INFO - Laptop add-to-cart dialog: Product added.
+2026-03-12 17:42:57,612 - INFO - Laptop added to cart: MacBook air
+2026-03-12 17:42:57,614 - INFO - Selecting random monitor
+2026-03-12 17:42:57,614 - INFO - Navigating to Monitors category
+2026-03-12 17:43:00,096 - INFO - Selected random monitor: Samsung galaxy s6
+2026-03-12 17:43:00,695 - INFO - Adding monitor to cart
+2026-03-12 17:43:03,604 - INFO - Monitor add-to-cart dialog: Product added.
+2026-03-12 17:43:03,611 - INFO - Monitor added to cart: Samsung galaxy s6
+2026-03-12 17:43:03,613 - INFO - Verifying cart. Expected products: 3
+2026-03-12 17:43:03,614 - INFO - Opening cart page
+2026-03-12 17:43:07,088 - INFO - Expected products: 3
+2026-03-12 17:43:07,088 - INFO - Actual products: 3
+2026-03-12 17:43:07,088 - INFO - Cart verification successful
+2026-03-12 17:43:07,090 - INFO - Starting checkout process
+2026-03-12 17:43:07,105 - INFO - Captured cart total: 1850
+2026-03-12 17:43:07,105 - INFO - Cart total captured: 1850
+2026-03-12 17:43:07,105 - INFO - Generated checkout test data: {'name': 'parna', 'country': 'India', 'city': 'Kolkata', 'card': '4999999999999999', 'month': '12', 'year': '2029'}
+2026-03-12 17:43:07,105 - INFO - Checkout test data: {'name': 'parna', 'country': 'India', 'city': 'Kolkata', 'card': '4999999999999999', 'month': '12', 'year': '2029'}
+2026-03-12 17:43:07,105 - INFO - Clicking Place Order button
+2026-03-12 17:43:07,152 - INFO - Filling purchase form
+2026-03-12 17:43:07,466 - INFO - Purchase form filled successfully
+2026-03-12 17:43:07,466 - INFO - Clicking Purchase button
+2026-03-12 17:43:07,728 - INFO - Verifying confirmation message
+2026-03-12 17:43:07,734 - INFO - Confirmation message: Thank you for your purchase!
+2026-03-12 17:43:07,738 - INFO - Confirmation details: Id: 8278757Amount: 1850 USDCard Number: 4999999999999999Name: parnaDate: 12/2/2026
+2026-03-12 17:43:07,738 - INFO - Confirmation details: Id: 8278757Amount: 1850 USDCard Number: 4999999999999999Name: parnaDate: 12/2/2026
+2026-03-12 17:43:07,738 - INFO - Closing confirmation modal
+2026-03-12 17:43:08,171 - INFO - Checkout test completed successfully
+2026-03-12 17:44:26,576 - INFO - Starting signup and login process
+2026-03-12 17:44:28,837 - INFO - Signup dialog message: Sign up successful.
+2026-03-12 17:44:48,683 - INFO - Login successful. Message: Welcome user_bab6852e
+2026-03-12 17:44:48,688 - INFO - Selecting phone product
+2026-03-12 17:44:48,688 - INFO - Navigating to Phones category
+2026-03-12 17:44:50,680 - INFO - Selected phone: Iphone 6 32gb
+2026-03-12 17:44:51,236 - INFO - Adding phone to cart
+2026-03-12 17:44:53,696 - INFO - Phone add-to-cart dialog: Product added.
+2026-03-12 17:44:53,703 - INFO - Phone added to cart: Iphone 6 32gb
+2026-03-12 17:44:53,705 - INFO - Selecting laptop product
+2026-03-12 17:44:53,706 - INFO - Navigating to Laptops category
+2026-03-12 17:44:55,172 - INFO - Selecting laptop: MacBook air
+2026-03-12 17:45:03,123 - INFO - Adding laptop to cart
+2026-03-12 17:45:04,156 - INFO - Laptop add-to-cart dialog: Product added.
+2026-03-12 17:45:04,162 - INFO - Laptop added to cart: MacBook air
+2026-03-12 17:45:04,163 - INFO - Selecting random monitor
+2026-03-12 17:45:04,164 - INFO - Navigating to Monitors category
+2026-03-12 17:45:05,937 - INFO - Selected random monitor: Samsung galaxy s6
+2026-03-12 17:45:06,472 - INFO - Adding monitor to cart
+2026-03-12 17:45:07,902 - INFO - Monitor add-to-cart dialog: Product added.
+2026-03-12 17:45:07,906 - INFO - Monitor added to cart: Samsung galaxy s6
+2026-03-12 17:45:07,908 - INFO - Verifying cart. Expected products: 3
+2026-03-12 17:45:07,909 - INFO - Opening cart page
+2026-03-12 17:45:11,375 - INFO - Expected products: 3
+2026-03-12 17:45:11,375 - INFO - Actual products: 3
+2026-03-12 17:45:11,375 - INFO - Cart verification successful
+2026-03-12 17:45:11,377 - INFO - Starting checkout process
+2026-03-12 17:45:11,383 - INFO - Captured cart total: 1850
+2026-03-12 17:45:11,383 - INFO - Cart total captured: 1850
+2026-03-12 17:45:11,383 - INFO - Generated checkout test data: {'name': 'parna', 'country': 'India', 'city': 'Kolkata', 'card': '4999999999999999', 'month': '12', 'year': '2030'}
+2026-03-12 17:45:11,383 - INFO - Checkout test data: {'name': 'parna', 'country': 'India', 'city': 'Kolkata', 'card': '4999999999999999', 'month': '12', 'year': '2030'}
+2026-03-12 17:45:11,383 - INFO - Clicking Place Order button
+2026-03-12 17:45:11,413 - INFO - Filling purchase form
+2026-03-12 17:45:11,727 - INFO - Purchase form filled successfully
+2026-03-12 17:45:11,727 - INFO - Clicking Purchase button
+2026-03-12 17:45:12,008 - INFO - Verifying confirmation message
+2026-03-12 17:45:12,013 - INFO - Confirmation message: Thank you for your purchase!
+2026-03-12 17:45:12,019 - INFO - Confirmation details: Id: 82980Amount: 1850 USDCard Number: 4999999999999999Name: parnaDate: 12/2/2026
+2026-03-12 17:45:12,019 - INFO - Confirmation details: Id: 82980Amount: 1850 USDCard Number: 4999999999999999Name: parnaDate: 12/2/2026
+2026-03-12 17:45:12,019 - INFO - Closing confirmation modal
+2026-03-12 17:45:12,450 - INFO - Checkout test completed successfully
+2026-03-12 18:10:51,113 - INFO - Starting signup and login process
+2026-03-12 18:10:52,904 - INFO - Signup dialog message: Sign up successful.
+2026-03-12 18:11:10,934 - INFO - Login successful. Message: Welcome user_61f44952
+2026-03-12 18:11:10,940 - INFO - Selecting phone product
+2026-03-12 18:11:10,941 - INFO - Navigating to Phones category
+2026-03-12 18:11:13,012 - INFO - Selected phone: Iphone 6 32gb
+2026-03-12 18:11:13,552 - INFO - Adding phone to cart
+2026-03-12 18:11:16,028 - INFO - Phone add-to-cart dialog: Product added.
+2026-03-12 18:11:16,033 - INFO - Phone added to cart: Iphone 6 32gb
+2026-03-12 18:11:16,034 - INFO - Selecting laptop product
+2026-03-12 18:11:16,035 - INFO - Navigating to Laptops category
+2026-03-12 18:11:18,512 - INFO - Selecting laptop: MacBook air
+2026-03-12 18:11:29,004 - INFO - Adding laptop to cart
+2026-03-12 18:11:30,094 - INFO - Laptop add-to-cart dialog: Product added.
+2026-03-12 18:11:30,099 - INFO - Laptop added to cart: MacBook air
+2026-03-12 18:11:30,101 - INFO - Selecting random monitor
+2026-03-12 18:11:30,101 - INFO - Navigating to Monitors category
+2026-03-12 18:11:32,014 - INFO - Monitor added to cart: None
+2026-03-12 18:11:32,015 - INFO - Verifying cart. Expected products: 3
+2026-03-12 18:11:32,016 - INFO - Opening cart page
+2026-03-12 18:11:35,480 - INFO - Expected products: 3
+2026-03-12 18:11:35,480 - INFO - Actual products: 2
+2026-03-12 18:11:35,495 - INFO - Starting checkout process
+2026-03-12 18:11:35,502 - INFO - Captured cart total: 1490
+2026-03-12 18:11:35,502 - INFO - Cart total captured: 1490
+2026-03-12 18:11:35,502 - INFO - Generated checkout test data: {'name': 'parna', 'country': 'India', 'city': 'Kolkata', 'card': '4999999999999999', 'month': '12', 'year': '2030'}
+2026-03-12 18:11:35,502 - INFO - Checkout test data: {'name': 'parna', 'country': 'India', 'city': 'Kolkata', 'card': '4999999999999999', 'month': '12', 'year': '2030'}
+2026-03-12 18:11:35,502 - INFO - Clicking Place Order button
+2026-03-12 18:11:35,528 - INFO - Filling purchase form
+2026-03-12 18:11:35,841 - INFO - Purchase form filled successfully
+2026-03-12 18:11:35,842 - INFO - Clicking Purchase button
+2026-03-12 18:11:36,123 - INFO - Verifying confirmation message
+2026-03-12 18:11:36,130 - INFO - Confirmation message: Thank you for your purchase!
+2026-03-12 18:11:36,135 - INFO - Confirmation details: Id: 774642Amount: 1490 USDCard Number: 4999999999999999Name: parnaDate: 12/2/2026
+2026-03-12 18:11:36,135 - INFO - Confirmation details: Id: 774642Amount: 1490 USDCard Number: 4999999999999999Name: parnaDate: 12/2/2026
+2026-03-12 18:11:36,135 - INFO - Closing confirmation modal
+2026-03-12 18:11:36,566 - INFO - Checkout test completed successfully
+2026-03-12 18:16:44,654 - INFO - Starting signup and login process
+2026-03-12 18:16:46,616 - INFO - Signup dialog message: Sign up successful.
+2026-03-12 18:17:08,708 - INFO - Login successful: Welcome user_3528d124
+2026-03-12 18:17:08,716 - INFO - Navigating to Phones category
+2026-03-12 18:17:11,768 - INFO - Selected product: Samsung galaxy s7
+2026-03-12 18:17:14,273 - INFO - Adding Samsung galaxy s7 to cart
+2026-03-12 18:17:15,450 - INFO - Phones add-to-cart dialog: Product added.
+2026-03-12 18:17:15,455 - INFO - Phone added to cart: Samsung galaxy s7
+2026-03-12 18:17:15,458 - INFO - Navigating to Laptops category
+2026-03-12 18:17:18,402 - INFO - Selected product: Sony vaio i5
+2026-03-12 18:17:20,343 - INFO - Adding Sony vaio i5 to cart
+2026-03-12 18:17:21,418 - INFO - Laptops add-to-cart dialog: Product added.
+2026-03-12 18:17:21,426 - INFO - Laptop added to cart: Sony vaio i5
+2026-03-12 18:17:21,429 - INFO - Navigating to Monitors category
+2026-03-12 18:17:24,415 - INFO - Selected product: Iphone 6 32gb
+2026-03-12 18:17:27,347 - INFO - Adding Iphone 6 32gb to cart
+2026-03-12 18:17:28,466 - INFO - Monitors add-to-cart dialog: Product added.
+2026-03-12 18:17:28,471 - INFO - Monitor added to cart: Iphone 6 32gb
+2026-03-12 18:17:28,473 - INFO - Verifying cart: expecting 3 products
+2026-03-12 18:17:28,473 - INFO - Opening cart page
+2026-03-12 18:17:31,441 - INFO - Expected products: 3
+2026-03-12 18:17:31,441 - INFO - Actual products: 3
+2026-03-12 18:17:31,441 - INFO - Cart verification successful
+2026-03-12 18:17:31,452 - INFO - Captured cart total: 2380
+2026-03-12 18:17:31,452 - INFO - Cart total captured: 2380
+2026-03-12 18:17:31,452 - INFO - Generated checkout test data: {'name': 'parna', 'country': 'India', 'city': 'Kolkata', 'card': '4999999999999999', 'month': '12', 'year': '2029'}
+2026-03-12 18:17:31,452 - INFO - Checkout test data: {'name': 'parna', 'country': 'India', 'city': 'Kolkata', 'card': '4999999999999999', 'month': '12', 'year': '2029'}
+2026-03-12 18:17:31,452 - INFO - Clicking Place Order button
+2026-03-12 18:17:31,479 - INFO - Filling purchase form
+2026-03-12 18:17:31,793 - INFO - Purchase form filled successfully
+2026-03-12 18:17:31,793 - INFO - Clicking Purchase button
+2026-03-12 18:17:32,080 - INFO - Confirmation message: Thank you for your purchase!
+2026-03-12 18:17:32,085 - INFO - Confirmation details: Id: 648504Amount: 2380 USDCard Number: 4999999999999999Name: parnaDate: 12/2/2026
+2026-03-12 18:17:32,085 - INFO - Confirmation details: Id: 648504Amount: 2380 USDCard Number: 4999999999999999Name: parnaDate: 12/2/2026
+2026-03-12 18:17:32,085 - INFO - Closing confirmation modal
+2026-03-12 18:17:32,517 - INFO - Checkout test completed successfully
+2026-03-12 18:26:28,958 - INFO - Starting signup and login process
+2026-03-12 18:26:30,703 - INFO - Signup dialog message: Sign up successful.
+2026-03-12 18:26:50,849 - INFO - Login successful. Message: Welcome user_16791a0c
+2026-03-12 18:26:50,855 - INFO - Selecting phone product
+2026-03-12 18:26:50,856 - INFO - Navigating to Phones category
+2026-03-12 18:26:52,925 - INFO - Selected phone: Iphone 6 32gb
+2026-03-12 18:26:53,458 - INFO - Adding phone to cart
+2026-03-12 18:26:55,879 - INFO - Phone add-to-cart dialog: Product added.
+2026-03-12 18:26:55,886 - INFO - Phone added to cart: Iphone 6 32gb
+2026-03-12 18:26:55,889 - INFO - Selecting laptop product
+2026-03-12 18:26:55,889 - INFO - Navigating to Laptops category
+2026-03-12 18:26:57,892 - INFO - Selecting laptop: MacBook air
+2026-03-12 18:26:59,857 - INFO - Adding laptop to cart
+2026-03-12 18:27:00,428 - INFO - Laptop add-to-cart dialog: Product added.
+2026-03-12 18:27:00,433 - INFO - Laptop added to cart: MacBook air
+2026-03-12 18:27:00,435 - INFO - Selecting random monitor
+2026-03-12 18:27:00,435 - INFO - Navigating to Monitors category
+2026-03-12 18:27:02,921 - INFO - Selected 2nd monitor: Nokia lumia 1520
+2026-03-12 18:27:05,928 - INFO - Monitor add-to-cart dialog message: Product added.
+2026-03-12 18:27:05,935 - INFO - Monitor added to cart: Nokia lumia 1520
+2026-03-12 18:27:05,937 - INFO - Verifying cart. Expected products: 3
+2026-03-12 18:27:05,937 - INFO - Opening cart page
+2026-03-12 18:27:09,941 - INFO - Expected products: 3
+2026-03-12 18:27:09,941 - INFO - Actual products: 3
+2026-03-12 18:27:09,941 - INFO - Cart verification successful
+2026-03-12 18:27:09,943 - INFO - Starting checkout process
+2026-03-12 18:27:09,949 - INFO - Captured cart total: 2310
+2026-03-12 18:27:09,949 - INFO - Cart total captured: 2310
+2026-03-12 18:27:09,950 - INFO - Generated checkout test data: {'name': 'parna', 'country': 'India', 'city': 'Kolkata', 'card': '4999999999999999', 'month': '12', 'year': '2030'}
+2026-03-12 18:27:09,950 - INFO - Checkout test data: {'name': 'parna', 'country': 'India', 'city': 'Kolkata', 'card': '4999999999999999', 'month': '12', 'year': '2030'}
+2026-03-12 18:27:09,950 - INFO - Clicking Place Order button
+2026-03-12 18:27:09,996 - INFO - Filling purchase form
+2026-03-12 18:27:10,316 - INFO - Purchase form filled successfully
+2026-03-12 18:27:10,317 - INFO - Clicking Purchase button
+2026-03-12 18:27:10,604 - INFO - Verifying confirmation message
+2026-03-12 18:27:10,610 - INFO - Confirmation message: Thank you for your purchase!
+2026-03-12 18:27:10,616 - INFO - Confirmation details: Id: 570357Amount: 2310 USDCard Number: 4999999999999999Name: parnaDate: 12/2/2026
+2026-03-12 18:27:10,616 - INFO - Confirmation details: Id: 570357Amount: 2310 USDCard Number: 4999999999999999Name: parnaDate: 12/2/2026
+2026-03-12 18:27:10,616 - INFO - Closing confirmation modal
+2026-03-12 18:27:11,046 - INFO - Checkout test completed successfully
+2026-03-12 18:33:19,026 - INFO - Starting signup and login process
+2026-03-12 18:33:23,668 - INFO - Signup dialog message: Sign up successful.
+2026-03-12 18:34:04,921 - INFO - Starting signup and login process
+2026-03-12 18:34:06,855 - INFO - Signup dialog message: Sign up successful.
+2026-03-12 18:34:35,959 - INFO - Login successful. Message: Welcome user_00697c34
+2026-03-12 18:34:35,966 - INFO - Selecting phone product
+2026-03-12 18:34:35,967 - INFO - Navigating to Phones category
+2026-03-12 18:34:38,036 - INFO - Selected phone: Iphone 6 32gb
+2026-03-12 18:34:38,576 - INFO - Adding phone to cart
+2026-03-12 18:34:41,628 - INFO - Phone add-to-cart dialog: Product added.
+2026-03-12 18:34:41,634 - INFO - Phone added to cart: Iphone 6 32gb
+2026-03-12 18:34:41,636 - INFO - Selecting laptop product
+2026-03-12 18:34:41,636 - INFO - Navigating to Laptops category
+2026-03-12 18:34:42,653 - INFO - Selecting laptop: MacBook air
+2026-03-12 18:34:45,221 - INFO - Adding laptop to cart
+2026-03-12 18:34:45,765 - INFO - Laptop add-to-cart dialog: Product added.
+2026-03-12 18:34:45,771 - INFO - Laptop added to cart: MacBook air
+2026-03-12 18:34:45,772 - INFO - Selecting random monitor
+2026-03-12 18:34:45,772 - INFO - Navigating to Monitors category
+2026-03-12 18:34:47,765 - INFO - Selected random monitor: Sony vaio i7
+2026-03-12 18:34:48,341 - INFO - Adding monitor to cart
+2026-03-12 18:34:51,261 - INFO - Monitor add-to-cart dialog: Product added.
+2026-03-12 18:34:51,267 - INFO - Monitor added to cart: Sony vaio i7
+2026-03-12 18:34:51,269 - INFO - Verifying cart. Expected products: 3
+2026-03-12 18:34:51,270 - INFO - Opening cart page
+2026-03-12 18:34:54,235 - INFO - Expected products: 3
+2026-03-12 18:34:54,235 - INFO - Actual products: 3
+2026-03-12 18:34:54,235 - INFO - Cart verification successful
+2026-03-12 18:34:54,236 - INFO - Starting checkout process
+2026-03-12 18:34:54,242 - INFO - Captured cart total: 2280
+2026-03-12 18:34:54,243 - INFO - Cart total captured: 2280
+2026-03-12 18:34:54,243 - INFO - Generated checkout test data: {'name': 'parna', 'country': 'India', 'city': 'Kolkata', 'card': '4999999999999999', 'month': '12', 'year': '2032'}
+2026-03-12 18:34:54,243 - INFO - Checkout test data: {'name': 'parna', 'country': 'India', 'city': 'Kolkata', 'card': '4999999999999999', 'month': '12', 'year': '2032'}
+2026-03-12 18:34:54,243 - INFO - Clicking Place Order button
+2026-03-12 18:34:54,277 - INFO - Filling purchase form
+2026-03-12 18:34:54,589 - INFO - Purchase form filled successfully
+2026-03-12 18:34:54,589 - INFO - Clicking Purchase button
+2026-03-12 18:34:54,871 - INFO - Verifying confirmation message
+2026-03-12 18:34:54,876 - INFO - Confirmation message: Thank you for your purchase!
+2026-03-12 18:34:54,881 - INFO - Confirmation details: Id: 7605406Amount: 2280 USDCard Number: 4999999999999999Name: parnaDate: 12/2/2026
+2026-03-12 18:34:54,881 - INFO - Confirmation details: Id: 7605406Amount: 2280 USDCard Number: 4999999999999999Name: parnaDate: 12/2/2026
+2026-03-12 18:34:54,881 - INFO - Closing confirmation modal
+2026-03-12 18:34:55,313 - INFO - Checkout test completed successfully
+2026-03-13 11:48:40,032 - INFO - Starting signup and login process
+2026-03-13 11:48:42,124 - INFO - Signup dialog message: Sign up successful.
+2026-03-13 11:48:49,470 - INFO - Login successful. Message: Welcome user_e0eb57d3
+2026-03-13 11:48:49,477 - INFO - Selecting phone product
+2026-03-13 11:48:49,478 - INFO - Navigating to Phones category
+2026-03-13 11:48:52,352 - INFO - Selected phone: Iphone 6 32gb
+2026-03-13 11:48:52,908 - INFO - Adding phone to cart
+2026-03-13 11:48:55,395 - INFO - Phone add-to-cart dialog: Product added.
+2026-03-13 11:48:55,401 - INFO - Phone added to cart: Iphone 6 32gb
+2026-03-13 11:48:55,403 - INFO - Selecting laptop product
+2026-03-13 11:48:55,404 - INFO - Navigating to Laptops category
+2026-03-13 11:48:56,881 - INFO - Selected random laptop: Nexus 6
+2026-03-13 11:48:57,514 - INFO - Adding laptop to cart
+2026-03-13 11:48:59,509 - INFO - Laptop add-to-cart dialog: Product added.
+2026-03-13 11:48:59,516 - INFO - Laptop added to cart: Nexus 6
+2026-03-13 11:48:59,517 - INFO - Selecting random monitor
+2026-03-13 11:48:59,518 - INFO - Navigating to Monitors category
+2026-03-13 11:49:01,793 - INFO - Selected random monitor: Nokia lumia 1520
+2026-03-13 11:49:02,354 - INFO - Adding monitor to cart
+2026-03-13 11:49:04,835 - INFO - Monitor add-to-cart dialog: Product added.
+2026-03-13 11:49:04,843 - INFO - Monitor added to cart: Nokia lumia 1520
+2026-03-13 11:49:04,845 - INFO - Verifying cart. Expected products: 3
+2026-03-13 11:49:04,845 - INFO - Opening cart page
+2026-03-13 11:49:08,335 - INFO - Expected products: 3
+2026-03-13 11:49:08,335 - INFO - Actual products: 3
+2026-03-13 11:49:08,336 - INFO - Cart verification successful
+2026-03-13 11:49:08,337 - INFO - Starting checkout process
+2026-03-13 11:49:08,346 - INFO - Captured cart total: 2260
+2026-03-13 11:49:08,346 - INFO - Cart total captured: 2260
+2026-03-13 11:49:08,346 - INFO - Generated checkout test data: {'name': 'parna', 'country': 'India', 'city': 'Kolkata', 'card': '4999999999999999', 'month': '12', 'year': '2031'}
+2026-03-13 11:49:08,346 - INFO - Checkout test data: {'name': 'parna', 'country': 'India', 'city': 'Kolkata', 'card': '4999999999999999', 'month': '12', 'year': '2031'}
+2026-03-13 11:49:08,347 - INFO - Clicking Place Order button
+2026-03-13 11:49:08,373 - INFO - Filling purchase form
+2026-03-13 11:49:08,688 - INFO - Purchase form filled successfully
+2026-03-13 11:49:08,689 - INFO - Clicking Purchase button
+2026-03-13 11:49:08,967 - INFO - Verifying confirmation message
+2026-03-13 11:49:08,973 - INFO - Confirmation message: Thank you for your purchase!
+2026-03-13 11:49:08,979 - INFO - Confirmation details: Id: 9772448Amount: 2260 USDCard Number: 4999999999999999Name: parnaDate: 13/2/2026
+2026-03-13 11:49:08,979 - INFO - Confirmation details: Id: 9772448Amount: 2260 USDCard Number: 4999999999999999Name: parnaDate: 13/2/2026
+2026-03-13 11:49:08,979 - INFO - Closing confirmation modal
+2026-03-13 11:49:09,410 - INFO - Checkout test completed successfully
+2026-03-13 11:50:45,376 - INFO - Starting signup and login process
+2026-03-13 11:50:47,094 - INFO - Signup dialog message: Sign up successful.
+2026-03-13 11:50:56,699 - INFO - Login successful. Message: Welcome user_289ae928
+2026-03-13 11:50:56,705 - INFO - Selecting phone product
+2026-03-13 11:50:56,705 - INFO - Navigating to Phones category
+2026-03-13 11:50:58,754 - INFO - Selected phone: Iphone 6 32gb
+2026-03-13 11:50:59,291 - INFO - Adding phone to cart
+2026-03-13 11:51:02,200 - INFO - Phone add-to-cart dialog: Product added.
+2026-03-13 11:51:02,206 - INFO - Phone added to cart: Iphone 6 32gb
+2026-03-13 11:51:02,208 - INFO - Selecting laptop product
+2026-03-13 11:51:02,209 - INFO - Navigating to Laptops category
+2026-03-13 11:51:08,352 - INFO - Selected random laptop: Sony vaio i7
+2026-03-13 11:51:08,902 - INFO - Adding laptop to cart
+2026-03-13 11:51:12,897 - INFO - Laptop add-to-cart dialog: Product added.
+2026-03-13 11:51:12,908 - INFO - Laptop added to cart: Sony vaio i7
+2026-03-13 11:51:12,912 - INFO - Selecting random monitor
+2026-03-13 11:51:12,913 - INFO - Navigating to Monitors category
+2026-03-13 11:51:19,335 - INFO - Selected random monitor: Apple monitor 24
+2026-03-13 11:51:19,926 - INFO - Adding monitor to cart
+2026-03-13 11:51:23,922 - INFO - Monitor add-to-cart dialog: Product added.
+2026-03-13 11:51:23,928 - INFO - Monitor added to cart: Apple monitor 24
+2026-03-13 11:51:23,930 - INFO - Verifying cart. Expected products: 3
+2026-03-13 11:51:23,930 - INFO - Opening cart page
+2026-03-13 11:51:26,696 - INFO - Expected products: 3
+2026-03-13 11:51:26,696 - INFO - Actual products: 3
+2026-03-13 11:51:26,696 - INFO - Cart verification successful
+2026-03-13 11:51:26,698 - INFO - Starting checkout process
+2026-03-13 11:51:26,706 - INFO - Captured cart total: 1980
+2026-03-13 11:51:26,707 - INFO - Cart total captured: 1980
+2026-03-13 11:51:26,707 - INFO - Generated checkout test data: {'name': 'parna', 'country': 'India', 'city': 'Kolkata', 'card': '4999999999999999', 'month': '12', 'year': '2031'}
+2026-03-13 11:51:26,707 - INFO - Checkout test data: {'name': 'parna', 'country': 'India', 'city': 'Kolkata', 'card': '4999999999999999', 'month': '12', 'year': '2031'}
+2026-03-13 11:51:26,707 - INFO - Clicking Place Order button
+2026-03-13 11:51:26,738 - INFO - Filling purchase form
+2026-03-13 11:51:27,058 - INFO - Purchase form filled successfully
+2026-03-13 11:51:27,059 - INFO - Clicking Purchase button
+2026-03-13 11:51:27,345 - INFO - Verifying confirmation message
+2026-03-13 11:51:27,349 - INFO - Confirmation message: Thank you for your purchase!
+2026-03-13 11:51:27,355 - INFO - Confirmation details: Id: 31526Amount: 1980 USDCard Number: 4999999999999999Name: parnaDate: 13/2/2026
+2026-03-13 11:51:27,356 - INFO - Confirmation details: Id: 31526Amount: 1980 USDCard Number: 4999999999999999Name: parnaDate: 13/2/2026
+2026-03-13 11:51:27,356 - INFO - Closing confirmation modal
+2026-03-13 11:51:27,776 - INFO - Checkout test completed successfully
+2026-03-13 11:51:40,167 - INFO - Starting signup and login process
+2026-03-13 11:51:42,083 - INFO - Signup dialog message: Sign up successful.
+2026-03-13 11:51:51,497 - INFO - Login successful. Message: Welcome user_ddbb3fc2
+2026-03-13 11:51:51,505 - INFO - Selecting phone product
+2026-03-13 11:51:51,506 - INFO - Navigating to Phones category
+2026-03-13 11:51:53,427 - INFO - Selected phone: Iphone 6 32gb
+2026-03-13 11:51:53,967 - INFO - Adding phone to cart
+2026-03-13 11:51:56,883 - INFO - Phone add-to-cart dialog: Product added.
+2026-03-13 11:51:56,889 - INFO - Phone added to cart: Iphone 6 32gb
+2026-03-13 11:51:56,892 - INFO - Selecting laptop product
+2026-03-13 11:51:56,893 - INFO - Navigating to Laptops category
+2026-03-13 11:52:03,044 - INFO - Selected random laptop: 2017 Dell 15.6 Inch
+2026-03-13 11:52:03,935 - INFO - Adding laptop to cart
+2026-03-13 11:52:07,479 - INFO - Laptop add-to-cart dialog: Product added.
+2026-03-13 11:52:07,484 - INFO - Laptop added to cart: 2017 Dell 15.6 Inch
+2026-03-13 11:52:07,486 - INFO - Selecting random monitor
+2026-03-13 11:52:07,487 - INFO - Navigating to Monitors category
+2026-03-13 11:52:13,963 - INFO - Selected random monitor: ASUS Full HD
+2026-03-13 11:52:14,516 - INFO - Adding monitor to cart
+2026-03-13 11:52:18,120 - INFO - Monitor add-to-cart dialog: Product added.
+2026-03-13 11:52:18,126 - INFO - Monitor added to cart: ASUS Full HD
+2026-03-13 11:52:18,128 - INFO - Verifying cart. Expected products: 3
+2026-03-13 11:52:18,129 - INFO - Opening cart page
+2026-03-13 11:52:20,906 - INFO - Expected products: 3
+2026-03-13 11:52:20,906 - INFO - Actual products: 1
+2026-03-13 11:52:20,913 - INFO - Starting checkout process
+2026-03-13 11:52:20,920 - INFO - Captured cart total: 790
+2026-03-13 11:52:20,920 - INFO - Cart total captured: 790
+2026-03-13 11:52:20,920 - INFO - Generated checkout test data: {'name': 'parna', 'country': 'India', 'city': 'Kolkata', 'card': '4999999999999999', 'month': '12', 'year': '2032'}
+2026-03-13 11:52:20,920 - INFO - Checkout test data: {'name': 'parna', 'country': 'India', 'city': 'Kolkata', 'card': '4999999999999999', 'month': '12', 'year': '2032'}
+2026-03-13 11:52:20,920 - INFO - Clicking Place Order button
+2026-03-13 11:52:20,953 - INFO - Filling purchase form
+2026-03-13 11:52:21,265 - INFO - Purchase form filled successfully
+2026-03-13 11:52:21,265 - INFO - Clicking Purchase button
+2026-03-13 11:52:21,544 - INFO - Verifying confirmation message
+2026-03-13 11:52:21,549 - INFO - Confirmation message: Thank you for your purchase!
+2026-03-13 11:52:21,553 - INFO - Confirmation details: Id: 3070284Amount: 1720 USDCard Number: 4999999999999999Name: parnaDate: 13/2/2026
+2026-03-13 11:52:21,553 - INFO - Confirmation details: Id: 3070284Amount: 1720 USDCard Number: 4999999999999999Name: parnaDate: 13/2/2026
+2026-03-13 11:53:52,165 - INFO - Starting signup and login process
+2026-03-13 11:53:54,135 - INFO - Signup dialog message: Sign up successful.
+2026-03-13 11:54:01,202 - INFO - Login successful. Message: Welcome user_11ac21c5
+2026-03-13 11:54:01,207 - INFO - Selecting phone product
+2026-03-13 11:54:01,208 - INFO - Navigating to Phones category
+2026-03-13 11:54:03,064 - INFO - Selected phone: Iphone 6 32gb
+2026-03-13 11:54:03,624 - INFO - Adding phone to cart
+2026-03-13 11:54:07,105 - INFO - Phone add-to-cart dialog: Product added.
+2026-03-13 11:54:07,109 - INFO - Phone added to cart: Iphone 6 32gb
+2026-03-13 11:54:07,111 - INFO - Selecting laptop product
+2026-03-13 11:54:07,112 - INFO - Navigating to Laptops category
+2026-03-13 11:54:13,259 - INFO - Selected random laptop: Dell i7 8gb
+2026-03-13 11:54:13,833 - INFO - Adding laptop to cart
+2026-03-13 11:54:17,307 - INFO - Laptop add-to-cart dialog: Product added.
+2026-03-13 11:54:17,313 - INFO - Laptop added to cart: Dell i7 8gb
+2026-03-13 11:54:17,315 - INFO - Selecting random monitor
+2026-03-13 11:54:17,315 - INFO - Navigating to Monitors category
+2026-03-13 11:54:23,736 - INFO - Selected random monitor: Sony vaio i7
+2026-03-13 11:54:24,344 - INFO - Adding monitor to cart
+2026-03-13 11:54:28,826 - INFO - Monitor add-to-cart dialog: Product added.
+2026-03-13 11:54:28,833 - INFO - Monitor added to cart: Sony vaio i7
+2026-03-13 11:54:28,834 - INFO - Verifying cart. Expected products: 3
+2026-03-13 11:54:28,835 - INFO - Opening cart page
+2026-03-13 11:54:32,303 - INFO - Expected products: 3
+2026-03-13 11:54:32,303 - INFO - Actual products: 3
+2026-03-13 11:54:32,303 - INFO - Cart verification successful
+2026-03-13 11:54:32,305 - INFO - Starting checkout process
+2026-03-13 11:54:32,313 - INFO - Captured cart total: 2280
+2026-03-13 11:54:32,314 - INFO - Cart total captured: 2280
+2026-03-13 11:54:32,314 - INFO - Generated checkout test data: {'name': 'parna', 'country': 'India', 'city': 'Kolkata', 'card': '4999999999999999', 'month': '12', 'year': '2026'}
+2026-03-13 11:54:32,314 - INFO - Checkout test data: {'name': 'parna', 'country': 'India', 'city': 'Kolkata', 'card': '4999999999999999', 'month': '12', 'year': '2026'}
+2026-03-13 11:54:32,314 - INFO - Clicking Place Order button
+2026-03-13 11:54:32,339 - INFO - Filling purchase form
+2026-03-13 11:54:32,653 - INFO - Purchase form filled successfully
+2026-03-13 11:54:32,653 - INFO - Clicking Purchase button
+2026-03-13 11:54:32,933 - INFO - Verifying confirmation message
+2026-03-13 11:54:32,938 - INFO - Confirmation message: Thank you for your purchase!
+2026-03-13 11:54:32,943 - INFO - Confirmation details: Id: 5844850Amount: 2280 USDCard Number: 4999999999999999Name: parnaDate: 13/2/2026
+2026-03-13 11:54:32,943 - INFO - Confirmation details: Id: 5844850Amount: 2280 USDCard Number: 4999999999999999Name: parnaDate: 13/2/2026
+2026-03-13 11:54:32,943 - INFO - Closing confirmation modal
+2026-03-13 11:54:33,379 - INFO - Checkout test completed successfully
+2026-03-13 11:54:41,419 - INFO - Starting signup and login process
+2026-03-13 11:54:43,900 - INFO - Signup dialog message: Sign up successful.
+2026-03-13 11:54:50,537 - INFO - Login successful. Message: Welcome user_14f3c9f9
+2026-03-13 11:54:50,543 - INFO - Selecting phone product
+2026-03-13 11:54:50,544 - INFO - Navigating to Phones category
+2026-03-13 11:54:52,372 - INFO - Selected phone: Iphone 6 32gb
+2026-03-13 11:54:52,907 - INFO - Adding phone to cart
+2026-03-13 11:55:02,281 - INFO - Phone add-to-cart dialog: Product added.
+2026-03-13 11:55:02,287 - INFO - Phone added to cart: Iphone 6 32gb
+2026-03-13 11:55:02,289 - INFO - Selecting laptop product
+2026-03-13 11:55:02,290 - INFO - Navigating to Laptops category
+2026-03-13 11:55:08,723 - INFO - Selected random laptop: MacBook Pro
+2026-03-13 11:55:09,293 - INFO - Adding laptop to cart
+2026-03-13 11:55:16,682 - INFO - Laptop add-to-cart dialog: Product added.
+2026-03-13 11:55:16,688 - INFO - Laptop added to cart: MacBook Pro
+2026-03-13 11:55:16,689 - INFO - Selecting random monitor
+2026-03-13 11:55:16,690 - INFO - Navigating to Monitors category
+2026-03-13 11:55:23,306 - INFO - Selected random monitor: Sony xperia z5
+2026-03-13 11:55:23,894 - INFO - Adding monitor to cart
+2026-03-13 11:55:30,972 - INFO - Monitor add-to-cart dialog: Product added.
+2026-03-13 11:55:30,977 - INFO - Monitor added to cart: Sony xperia z5
+2026-03-13 11:55:30,979 - INFO - Verifying cart. Expected products: 3
+2026-03-13 11:55:30,979 - INFO - Opening cart page
+2026-03-13 11:55:35,286 - INFO - Expected products: 3
+2026-03-13 11:55:35,287 - INFO - Actual products: 2
+2026-03-13 11:55:35,293 - INFO - Starting checkout process
+2026-03-13 11:55:35,300 - INFO - Captured cart total: 1110
+2026-03-13 11:55:35,300 - INFO - Cart total captured: 1110
+2026-03-13 11:55:35,300 - INFO - Generated checkout test data: {'name': 'parna', 'country': 'India', 'city': 'Kolkata', 'card': '4999999999999999', 'month': '12', 'year': '2026'}
+2026-03-13 11:55:35,300 - INFO - Checkout test data: {'name': 'parna', 'country': 'India', 'city': 'Kolkata', 'card': '4999999999999999', 'month': '12', 'year': '2026'}
+2026-03-13 11:55:35,300 - INFO - Clicking Place Order button
+2026-03-13 11:55:35,326 - INFO - Filling purchase form
+2026-03-13 11:56:19,449 - INFO - Starting signup and login process
+2026-03-13 11:56:21,220 - INFO - Signup dialog message: Sign up successful.
+2026-03-13 11:56:28,794 - INFO - Login successful. Message: Welcome user_07049937
+2026-03-13 11:56:28,800 - INFO - Selecting phone product
+2026-03-13 11:56:28,801 - INFO - Navigating to Phones category
+2026-03-13 11:56:30,558 - INFO - Selected phone: Iphone 6 32gb
+2026-03-13 11:56:31,095 - INFO - Adding phone to cart
+2026-03-13 11:56:34,023 - INFO - Phone add-to-cart dialog: Product added.
+2026-03-13 11:56:34,030 - INFO - Phone added to cart: Iphone 6 32gb
+2026-03-13 11:56:34,031 - INFO - Selecting laptop product
+2026-03-13 11:56:34,032 - INFO - Navigating to Laptops category
+2026-03-13 11:56:40,177 - INFO - Selected random laptop: Dell i7 8gb
+2026-03-13 11:56:40,738 - INFO - Adding laptop to cart
+2026-03-13 11:56:44,194 - INFO - Laptop add-to-cart dialog: Product added.
+2026-03-13 11:56:44,202 - INFO - Laptop added to cart: Dell i7 8gb
+2026-03-13 11:56:44,203 - INFO - Selecting random monitor
+2026-03-13 11:56:44,204 - INFO - Navigating to Monitors category
+2026-03-13 11:56:54,640 - INFO - Selected random monitor: ASUS Full HD
+2026-03-13 11:56:55,181 - INFO - Adding monitor to cart
+2026-03-13 11:56:58,735 - INFO - Monitor add-to-cart dialog: Product added.
+2026-03-13 11:56:58,741 - INFO - Monitor added to cart: ASUS Full HD
+2026-03-13 11:56:58,743 - INFO - Verifying cart. Expected products: 3
+2026-03-13 11:56:58,743 - INFO - Opening cart page
+2026-03-13 11:57:01,708 - INFO - Expected products: 3
+2026-03-13 11:57:01,708 - INFO - Actual products: 3
+2026-03-13 11:57:01,708 - INFO - Cart verification successful
+2026-03-13 11:57:01,709 - INFO - Starting checkout process
+2026-03-13 11:57:01,718 - INFO - Captured cart total: 1720
+2026-03-13 11:57:01,718 - INFO - Cart total captured: 1720
+2026-03-13 11:57:01,718 - INFO - Generated checkout test data: {'name': 'parna', 'country': 'India', 'city': 'Kolkata', 'card': '4999999999999999', 'month': '12', 'year': '2032'}
+2026-03-13 11:57:01,718 - INFO - Checkout test data: {'name': 'parna', 'country': 'India', 'city': 'Kolkata', 'card': '4999999999999999', 'month': '12', 'year': '2032'}
+2026-03-13 11:57:01,718 - INFO - Clicking Place Order button
+2026-03-13 11:57:01,742 - INFO - Filling purchase form
+2026-03-13 11:57:02,079 - INFO - Purchase form filled successfully
+2026-03-13 11:57:02,079 - INFO - Clicking Purchase button
+2026-03-13 11:57:02,377 - INFO - Verifying confirmation message
+2026-03-13 11:57:02,388 - INFO - Confirmation message: Thank you for your purchase!
+2026-03-13 11:57:02,397 - INFO - Confirmation details: Id: 6578829Amount: 1720 USDCard Number: 4999999999999999Name: parnaDate: 13/2/2026
+2026-03-13 11:57:02,397 - INFO - Confirmation details: Id: 6578829Amount: 1720 USDCard Number: 4999999999999999Name: parnaDate: 13/2/2026
+2026-03-13 11:57:02,397 - INFO - Closing confirmation modal
+2026-03-13 11:57:02,837 - INFO - Checkout test completed successfully
